@@ -1,0 +1,28 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Launchkey Bridge</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; padding: 12px; background: #17171a; color: #e8e8ec; font: 13px/1.4 -apple-system, system-ui, sans-serif; }
+  button { font: inherit; padding: 5px 10px; margin: 0 6px 6px 0; border-radius: 6px; border: 1px solid #3a3a42; background: #26262c; color: inherit; }
+  textarea { box-sizing: border-box; width: 100%; font: 12px/1.4 Menlo, monospace; background: #101013; color: inherit; border: 1px solid #3a3a42; border-radius: 6px; padding: 8px; }
+  #faders, #mapped { margin-bottom: 8px; opacity: .7; }
+  #status { opacity: .7; margin-bottom: 8px; }
+</style>
+<div id="status">Connecting…</div>
+<div id="transport">
+  <button data-learn="play">Learn Play</button>
+  <button data-learn="stop">Learn Stop</button>
+  <button data-learn="record">Learn Record</button>
+  <button data-learn="loop">Learn Loop</button>
+</div>
+<div id="mapped"></div>
+<div id="faders">Faders 1–8: tracks. Fader 9: master.</div>
+<button id="dawOn">DAW mode on</button>
+<button id="dawOff">DAW mode off</button>
+<button id="clear">Clear log</button>
+<button id="select">Select report</button>
+<textarea id="devices" rows="6" readonly aria-label="MIDI devices"></textarea>
+<textarea id="log" rows="14" readonly aria-label="MIDI log"></textarea>
+<script src="vendor/luna.global.js"></script>
+<script src="main.js"></script>

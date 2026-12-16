@@ -1,0 +1,20 @@
+{
+    "package_name": "Launchkey Bridge",
+    "id": "com.matt.launchkey_bridge",
+    "title": "Launchkey Bridge",
+    "version": "0.6.0",
+    "manufacturer": "Matt",
+    "description": "Launchkey MK4 mixer, transport and plugin control, plus a MIDI monitor, for LUNA.",
+    "categories": [
+        "MIDI"
+    ],
+    "min_luna_version": "3.1.2",
+    "html": "index.html",
+    "target": "window",
+    "run_hidden": true,
+    "unload_on_close": false,
+    "width": 760,
+    "height": 620,
+    "icon": "icon.png",
+    "screenshot": "screenshot.png"
+}
